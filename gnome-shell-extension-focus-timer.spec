@@ -2,12 +2,14 @@
 %global uuid        %{extension}@focustimerhq.github.io
 %global forgeurl    https://github.com/focustimerhq/gnome-shell-extension-focus-timer
 
+%global tag 3
+
 
 Name:           gnome-shell-extension-%{extension}
-Version:        3
+Version:        %tag
 Release:        %autorelease
 Summary:        GNOME Shell integration for the Focus Timer app
-License:        GPL-3.0-only
+License:        GPL-3.0-or-later
 URL:            %forgeurl
 BuildArch:      noarch
 
@@ -23,8 +25,8 @@ BuildRequires:  pkgconfig(gio-2.0)
 
 Requires:       gnome-shell >= 45
 Requires:       focus-timer
+Requires:       glib2
 Recommends:     gnome-extensions-app
-Provides:       %{extension} = %{version}-%{release}
 
 
 %description
